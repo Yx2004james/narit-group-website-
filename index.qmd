@@ -1,0 +1,62 @@
+---
+title: ""
+---
+
+<div class="hero">
+
+
+
+<p>Visit to the National Astronomical Research Institute of Thailand</p>
+
+</div>
+
+<style>
+
+/* 淡星空背景 */
+body{
+background:
+linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+/* 首页区域 */
+.hero{
+height:95vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+/* 主标题 */
+.hero h1{
+font-size:220px;
+font-weight:900;
+color:white;
+letter-spacing:10px;
+margin:0;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-shadow:
+0 0 20px rgba(255,255,255,0.6),
+0 0 40px rgba(120,160,255,0.5);
+}
+
+/* 副标题 */
+.hero p{
+font-size:42px;
+color:#e0e0e0;
+margin-top:50px;
+max-width:900px;
+text-align:center;
+}
+
+</style>

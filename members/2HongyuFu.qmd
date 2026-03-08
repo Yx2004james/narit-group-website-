@@ -1,0 +1,40 @@
+---
+title: "Member 2"
+---
+
+# Hongyu Fu
+
+Faculty: Faculty of CAMT
+
+---
+
+## Personal Photo at NARIT
+
+![](../images/m2.jpg)
+
+---
+
+## Personal Video
+
+<video width="500" controls>
+<source src="../video/narit-video.mp4" type="video/mp4">
+</video>
+
+---
+
+## Personal Impressions
+
+Visiting NARIT was a meaningful and educational experience. I was able to see real astronomical instruments and learn about how scientists observe the universe. The environment of the institute was very professional and inspiring. This visit helped me better understand how astronomy research is conducted and increased my interest in science.
+
+---
+
+## Knowledge Gained
+
+- Basic grasp of telescope mechanics.
+- Knowledge of how astronomers observe celestial bodies.
+- Understanding of scientific data collection and analysis.
+
+---
+## Future Applications
+
+The knowledge I gained from this visit can help me improve my analytical and scientific thinking. It also encourages me to explore more topics related to science and technology in the future.

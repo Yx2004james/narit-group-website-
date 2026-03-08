@@ -1,0 +1,35 @@
+---
+title: "Member 6"
+---
+
+# Zhangbo Yang
+
+Faculty: Faculty of CAMT
+
+---
+
+## Personal Photo at NARIT
+
+![](../images/m6.jpg)
+
+---
+
+## Personal Video
+
+<video width="500" controls>
+<source src="../video/narit-video.mp4" type="video/mp4">
+</video>
+
+---
+
+## Personal Impressions
+
+My visit to NARIT was an incredibly rewarding and memorable experience. The interactive exhibits on planetary gravity in the exhibition hall were highly engaging. Through intuitive demonstrations and hands-on operations, I not only truly felt the differences in gravitational force on the surfaces of different planets, but also gained a more vivid understanding of the application of the law of universal gravitation in celestial motion. This completely broke the abstractness of textbook knowledge and sparked a stronger desire to explore the field of astrophysics in me.
+
+---
+
+## Knowledge Gained
+
+- Mastered the core calculation principles of planetary gravity and understood the influence of mass and radius on planetary surface gravity
+- Learned about the gravitational differences among the eight planets in the solar system and their shaping effects on planetary environments
+- Acquired basic knowledge of gravity's application in celestial motion and spacecraft orbit design

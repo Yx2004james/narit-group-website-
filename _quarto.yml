@@ -1,0 +1,40 @@
+project:
+  type: website
+
+website:
+  title: "NARIT Field Trip"
+  site-url: ""
+  navbar:
+    title: "NARIT Field Trip"
+    href: index.qmd
+
+    left:
+      - href: About.qmd
+        text: About
+      - href: trip.qmd
+        text: Trip
+      - text: Members
+        menu:
+          - href: members/1XiangYang.qmd
+            text: Xiang Yang
+          - href: members/2HongyuFu.qmd
+            text: Hongyu Fu
+          - href: members/3ZhenyuPan.qmd
+            text: Zhenyu Pan
+          - href: members/4WentaoDai.qmd
+            text: Wentao Dai
+          - href: members/5YanHuang.qmd
+            text: Yan Huang
+          - href: members/6BoyangZhang.qmd
+            text: Boyang Zhang
+          - href: members/7yu'chen'jiang.qmd
+            text: Yu'Chen'Jiang
+          - href: members/8Member8.qmd
+            text: Member 8
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css

@@ -1,0 +1,34 @@
+---
+title: "Trip to NARIT"
+---
+
+# NARIT Documentary
+
+<video width="600" controls>
+<source src="video/narit-video.mp4" type="video/mp4">
+</video>
+
+---
+
+# Activity Report
+
+Our group visited the National Astronomical Research Institute of Thailand (NARIT). During the visit, we explored various astronomy exhibitions and participated in guided activities.
+
+## Activities
+
+- Observed astronomical telescopes
+- Learned about space exploration
+- Explored astronomy exhibitions
+- Participated in science demonstrations
+
+## Activity Photos
+
+![](images/A1.jpg)
+
+![](images/A2.jpg)
+
+![](images/A3.jpg)
+
+![](images/A4.jpg)
+
+![](images/A5.jpg)

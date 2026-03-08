@@ -1,0 +1,41 @@
+---
+title: "Member 5"
+---
+
+# Yan Huang
+
+Faculty: Faculty of ICDI
+
+---
+
+## Personal Photo at NARIT
+
+![](../images/m5.jpg)
+
+---
+
+## Personal Video
+
+<video width="500" controls>
+<source src="../video/narit-video.mp4" type="video/mp4">
+</video>
+
+---
+
+## Personal Impressions
+
+Visiting the astronomy museum was a really memorable experience. I saw many interesting exhibits and scientific tools about space. It was amazing to learn how scientists explore the universe and study stars and planets. This visit helped me understand how wonderful and big the universe is. I will never forget this interesting trip
+
+---
+
+## Knowledge Gained
+
+- Basic grasp of telescope mechanics 
+- Knowledge of how astronomers observe celestial bodies. 
+- Understanding of scientific data collection and analysis.  
+
+---
+
+## Future Applications
+
+After this experience at the planetarium, I find astronomy very interesting. I believe that when I study astronomical knowledge in the future, I will use the knowledge from this experience and it will also motivate me to learn about astronomy.

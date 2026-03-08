@@ -1,0 +1,41 @@
+---
+title: "Member 4"
+---
+
+# Wentao Dai
+
+Faculty: Faculty of CAMT
+
+---
+
+## Personal Photo at NARIT
+
+![](../images/m4.jpg)
+
+---
+
+## Personal Video
+
+<video width="500" controls>
+<source src="../video/narit-video.mp4" type="video/mp4">
+</video>
+
+---
+
+## Personal Impressions
+
+My visit to NARIT was a memorable experience. I had the opportunity to see many interesting exhibits and scientific equipment related to astronomy. It was fascinating to learn how scientists explore space and study celestial objects. This visit made me realize how amazing the universe is.
+
+---
+
+## Knowledge Gained
+
+- Understanding how telescopes are used in astronomy  
+- Learning about stars, planets, and galaxies  
+- Knowing how astronomers collect information about space  
+
+---
+
+## Future Applications
+
+The knowledge from this visit can help me better understand science topics in my studies. It also inspired me to continue learning about astronomy and other scientific fields in the future.

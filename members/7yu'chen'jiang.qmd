@@ -1,0 +1,8 @@
+---
+title: "member 7"
+format: html
+---
+yuchenjiang 
+personal photo
+By operating the simulator, I learned the difference between moon phases and a lunar eclipse. Phases depend on the Moon’s position, while eclipses occur when Earth casts a shadow. It was a hands‑on way to master these cool space facts.
+![](photo.jpg)

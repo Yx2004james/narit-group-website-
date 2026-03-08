@@ -1,0 +1,41 @@
+---
+title: "Member 3"
+---
+
+# Zhenyu Pan
+
+Faculty: Faculty of CAMT
+
+---
+
+## Personal Photo at NARIT
+
+![](../images/m3.jpg)
+
+---
+
+## Personal Video
+
+<video width="500" controls>
+<source src="../video/narit-video.mp4" type="video/mp4">
+</video>
+
+---
+
+## Personal Impressions
+
+The trip to NARIT was very exciting for me. It was my first time visiting an astronomical research institute. I enjoyed seeing the telescopes and learning about space science. The explanations given by the staff were very clear and interesting, which made the visit more enjoyable.
+
+---
+
+## Knowledge Gained
+
+- Learning about the role of telescopes in astronomy  
+- Understanding the basic concepts of space observation  
+- Knowing how scientists study planets and galaxies  
+
+---
+
+## Future Applications
+
+This experience helped me become more interested in astronomy and scientific research. The knowledge I gained can help me in my future studies and motivate me to learn more about science and technology.
